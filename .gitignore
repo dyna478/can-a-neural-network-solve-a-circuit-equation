@@ -1,0 +1,5 @@
+__pycache__/
+*.py[cod]
+logs/
+presentation_questions.pdf
+figures/preliminary_pinn_stiffness_scaling.png

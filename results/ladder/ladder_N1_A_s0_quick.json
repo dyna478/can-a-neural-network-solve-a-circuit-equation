@@ -1,0 +1,1 @@
+{"N": 1, "dim": 2, "variant": "A", "seed": 0, "rel_l2": 3.084237446513214, "res": 0.00491259913109512, "icloss": 2.6825998683835253e-05, "seconds": 19.575958251953125, "adam_iters": 1500, "lbfgs_iters": 100, "width": 50, "zeta": 0.2, "kappa": 0.4, "tau_end": 30.0}

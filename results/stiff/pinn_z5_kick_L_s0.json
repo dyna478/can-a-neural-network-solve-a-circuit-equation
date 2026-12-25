@@ -1,0 +1,1 @@
+{"zeta": 5, "ic": "kick", "variant": "L", "seed": 0, "rel_l2": 0.0008430752814413513, "res": 1.1485053983668534e-07, "icloss": 2.974868805676722e-14, "adam_iters": 10000, "lbfgs_iters": 1000, "tau_end": 50.0}

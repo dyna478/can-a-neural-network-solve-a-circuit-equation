@@ -1,0 +1,1 @@
+{"zeta": 5, "ic": "charge", "variant": "L", "seed": 1, "rel_l2": 0.0003163882862745127, "res": 2.0838386209177983e-07, "icloss": 2.4295058782328026e-11, "adam_iters": 10000, "lbfgs_iters": 1000, "tau_end": 50.0}
